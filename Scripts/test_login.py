@@ -10,6 +10,6 @@ def test_TC1(setup):
     login.login_btn()
     print(driver.title)
     sleep(3)
-
+    print("Hello World")
 
 
